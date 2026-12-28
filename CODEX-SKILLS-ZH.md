@@ -195,3 +195,11 @@
 | 编号 | 技能 | 调用 | 来源 |
 |---|---|---|---|
 | 32 | [合并多张表格](.agents/skills/zh-consolidate-spreadsheets/SKILL.md) | `$zh-consolidate-spreadsheets` | [Consolidate spreadsheets](https://learn.chatgpt.com/use-cases/consolidate-spreadsheets) |
+
+## 个人扩展 · 3D 产品设计（共 122 项，含原 121 项）
+
+| 编号 | 技能 | 调用 | 来源 |
+|---|---|---|---|
+| 122 | [3D 产品设计](.agents/skills/zh-3d-product-design/SKILL.md) | `$zh-3d-product-design` | 个人扩展 |
+
+安装 cadquery 和 trimesh 后运行 `python .agents/skills/zh-3d-product-design/scripts/smoke.py ./case-test`，输出目录须不存在。

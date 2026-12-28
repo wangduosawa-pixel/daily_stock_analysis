@@ -6,7 +6,8 @@ import trimesh
 
 out = Path(sys.argv[1])
 out.mkdir(parents=True, exist_ok=False)
-body = cq.Workplane("XY").box(80, 50, 30).faces(">Z").shell(-2)
+body = cq.Workplane("XY").box(80, 50, 30).cut(
+    cq.Workplane("XY").box(76, 46, 30).translate((0, 0, 2)))
 step, stl = out / "case.step", out / "case.stl"
 cq.exporters.export(body, str(step))
 cq.exporters.export(body, str(stl))

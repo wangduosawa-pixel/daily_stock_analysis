@@ -1,0 +1,9 @@
+{
+  "requires": [
+    "node",
+    "npm"
+  ],
+  "checks": [
+    "references/tools.md"
+  ]
+}

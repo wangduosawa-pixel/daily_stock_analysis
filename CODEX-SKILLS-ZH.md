@@ -203,3 +203,8 @@
 | 122 | [3D 产品设计](.agents/skills/zh-3d-product-design/SKILL.md) | `$zh-3d-product-design` | 个人扩展 |
 
 安装 cadquery 和 trimesh 后运行 `python .agents/skills/zh-3d-product-design/scripts/smoke.py ./case-test`，输出目录须不存在。
+
+## 个人扩展 · 3D 游戏场景与物理仿真
+
+- [3D 游戏场景与物理仿真](.agents/skills/game-scene-physics-zh/SKILL.md) — `$game-scene-physics-zh`；15 项开源候选组件、工程车沙盒分阶段实施、画质及浏览器验收，与现有游戏技能和 OpenGame/SceneAnything 协同。
+- [组件目录](.agents/skills/game-scene-physics-zh/references/tools.md)；可使用现有中文技能同步脚本按需更新，运行时依赖仅在当前游戏项目选择安装。

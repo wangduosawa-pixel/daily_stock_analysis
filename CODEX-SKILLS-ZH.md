@@ -208,3 +208,10 @@
 
 - [3D 游戏场景与物理仿真](.agents/skills/game-scene-physics-zh/SKILL.md) — `$game-scene-physics-zh`；15 项开源候选组件、工程车沙盒分阶段实施、画质及浏览器验收，与现有游戏技能和 OpenGame/SceneAnything 协同。
 - [组件目录](.agents/skills/game-scene-physics-zh/references/tools.md)；可使用现有中文技能同步脚本按需更新，运行时依赖仅在当前游戏项目选择安装。
+
+## 个人扩展 · 免费读取公开网页
+
+- [本地网页读取](.agents/skills/zh-public-web-local/SKILL.md) 支持按需匹配公开网址的解读、翻译和核实任务。例如“帮我核实这个网页里的公告”。也可指定 `$zh-public-web-local`。本技能不调用 Firecrawl 或收费接口，不改变其他插件。
+- 已启用 [macOS 同步器](scripts/codex_skills_zh_sync.py) 的设备在下次成功同步时收到技能。同步时检查元数据、依赖、脚本语法和文件完整性。每次抓取前自动离线测试，通过后才会请求页面。仅需 Python 3.10+ 标准库。动态网页可按需使用现有获准的隔离浏览器。
+- 同步器仅在缺少配置时创建 `~/.config/codex-skills-zh/zh-public-web-local.json`。其中 `enabled` 控制本技能，`allow_browser` 控制浏览器备用路径，`max_chars` 控制最多输出的正文字符数（1 到 50000）。停用可将 `enabled` 改为 `false`，保留其余配置。同步不会自动删除旧技能。
+- 可在 `~/Library/Application Support/CodexSkillsZH/status.json` 查找 `zh-public-web-local`。若显示本地冲突，同步器保留已有副本。若没有同步服务或未联网，GitHub 更新本身不能启动本机服务。

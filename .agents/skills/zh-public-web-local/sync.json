@@ -1,0 +1,9 @@
+{
+  "requires": ["python3"],
+  "defaults": {
+    "enabled": true,
+    "allow_browser": true,
+    "max_chars": 50000
+  },
+  "checks": ["scripts/reader.py"]
+}
